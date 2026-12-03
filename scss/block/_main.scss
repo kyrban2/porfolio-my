@@ -1,0 +1,9 @@
+.main{
+	margin-bottom: 80px;
+	@include tablet{
+		margin-bottom: 60px;
+		}
+	@include mobile{
+		margin-bottom: 40px;
+	}
+}

@@ -1,0 +1,30 @@
+.portfolio {
+	margin-bottom: 50px;
+	@include tablet{
+		margin-bottom: 40px;
+	}
+		@include tablet{
+		margin-bottom: 60px;
+	}
+}
+
+.portfolio__block {
+}
+.portfolio__title {
+	margin-bottom: 30px;
+	@include mobile{
+		margin-bottom: 20px;
+	}
+}
+
+.porfolio__cards {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap:30px;
+	@include tablet{
+			grid-template-columns: 1fr 1fr;
+		}
+	@include mobile{
+			grid-template-columns: 1fr;
+	}
+}

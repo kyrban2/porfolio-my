@@ -1,0 +1,54 @@
+@import url(https://fonts.googleapis.com/css?family=Manrope:300,regular,700,800);
+@import url(https://fonts.googleapis.com/css?family=Inter:regular,700);
+html {
+	scroll-behavior: smooth;
+}
+body {
+	font-family: 'Manrope', sans-serif;
+	font-size: 16px;
+	color: #000000;
+
+}
+a {
+	color: #0F7DFF;
+	text-decoration: underline;
+}
+a:focus,
+button:focus {
+	outline-offset: 1px;
+	outline: #005fcc auto 1px;
+}
+
+.title-section {
+	font-weight: 700;
+font-size: 28px;
+line-height: 1;
+color: #000;
+	@include tablet {
+		font-size: 24px;
+	}
+
+}
+.title-1 {	font-weight: 800;
+		font-size: 32px;
+		line-height: 1;
+			// max-width: 100%;
+			margin-bottom: 5px;
+			color: #000;
+		}
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	word-spacing: nowrap;
+	width: 1px;
+}
+.no-scroll {
+	overflow-y: hidden;
+}
+
+.hidden{
+	display: none;
+}

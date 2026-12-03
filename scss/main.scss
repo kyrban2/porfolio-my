@@ -1,0 +1,16 @@
+@import "./base/reset";
+@import "./base/mixins";
+@import "./base/base.scss";
+@import "./base/container.scss";
+// Blocks
+@import "./block/_header.scss";
+@import "./block/_social.scss";
+@import "./block/about.scss";
+@import "./block/main.scss";
+@import "./block/badge.scss";
+@import "./block/porfolio";
+@import "./block/projects.scss";
+@import "./block/offer";
+@import "./block/footer.scss";
+@import "./block/modal";
+@import "./block/fancybox"

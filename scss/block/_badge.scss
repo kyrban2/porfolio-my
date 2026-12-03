@@ -1,0 +1,39 @@
+
+.badge {
+	border-radius: 2px;
+padding: 2px 6px;
+font-weight: 700;
+font-size: 12px;
+color: #fff;
+
+background: #000;
+}
+ .badge--html{
+	background: #414141;
+}
+.badge--css {
+	background: #39a0ff;
+}
+.badge--scss {
+	background: #dd6adf;
+}
+.badge--gulp{
+	background: #ec473c;
+}
+.badge--js {
+	background: #ffce20;
+}
+.badge--react {
+	background: #33d6f0;
+}
+
+.badge--node {
+	background: #67cf00;
+}
+.badge--php {
+	background: #b07fed;
+}
+
+.badge--press {
+	background: #0f8cc6;
+}

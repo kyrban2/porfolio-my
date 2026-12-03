@@ -1,0 +1,24 @@
+.footer {
+	padding: 20px 0;
+	background: #131313;
+	color: rgba(255, 255, 255, 0.5);
+	font-size: 14px;
+	a{
+		color: rgba(255, 255, 255, 0.75);
+	}
+	@include mobile {
+		padding: 10px;
+		font-size: 12px;
+	}
+}
+
+.footer__content {
+	display: flex;
+	justify-content: space-around;
+	gap: 30px;
+	@include mobile {
+		flex-direction: column;
+		
+		gap: 10px;
+	}
+}
