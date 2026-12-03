@@ -553,10 +553,12 @@ button:focus {
   width: 768px;
   background: #fff;
   color: #2f2f2f;
+  max-height: 740px;
   display: none;
 }
 @media (max-width: 1220px) {
   .modal {
+    max-height: unset;
     width: 738px;
   }
 }
